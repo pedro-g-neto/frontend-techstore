@@ -1,0 +1,11 @@
+1ª Questão:
+a)Ao digitar uma URL no navegador e pressionar Enter, o navegador envia uma requisição ao servidor DNS (Domain Name Server) que retorna o endereço IP correspondente ao domínio enviado pelo usuário ao navegador. Com esse endereço IP, o navegador realiza uma nova requisição HTTP para o servidor WEB, que retorna uma cópia dos arquivos do sistema hospedado no endereço correspondente. O papel do HTTPS é solicitar e entregar o site, enquanto o HTTPS garante que essa troca seja segura e confiável.
+b) L1: GET
+L3: GET | POST
+L4: O método GET é utilizado quando o navegador envia uma requisição para buscar dados no servidor WEB. Quanto ao método POST, ele é utilizado quando se quer enviar dados do usuário para o servidor.
+
+c)
+
+1. Compactação e Otimização de Imagens: redimensionar imagens para o tamanho exato de exibição e aplicar compressão sem perda de qualidade visual reduz os dados transferidos.
+2. Uso de Cache do Navegador: Essa técnica instrui o navegador a "guardar" arquivos estáticos localmente no dispositivo do usuário. Assim, quando ele visita a página novamente ou navega por outras seções, o navegador não precisa baixar tudo de novo do servidor.
+3. Minificação de Código (HTML, CSS e JS): remover todos os caracteres desnecessários do código sem alterar sua lógica. Isso resulta em arquivos mais leves que o navegador consegue ler e processar muito mais rápido
